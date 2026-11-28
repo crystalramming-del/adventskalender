@@ -28,5 +28,19 @@ for (const door of doors) {
   grid.appendChild(btn);
 }
 
+// Schneefall: 40 Flocken mit zufälliger Position/Größe/Dauer (reduces motion: CSS blend aus)
+const snow = document.getElementById("snow");
+const FLAKES = ["❄", "❅", "❆", "•"];
+for (let i = 0; i < 40; i++) {
+  const s = document.createElement("span");
+  s.textContent = FLAKES[i % FLAKES.length];
+  s.style.left = `${(i * 2.5 + Math.random() * 2).toFixed(1)}%`;
+  s.style.fontSize = `${(8 + Math.random() * 14).toFixed(0)}px`;
+  s.style.animationDuration = `${(7 + Math.random() * 12).toFixed(1)}s`;
+  s.style.animationDelay = `${(-Math.random() * 15).toFixed(1)}s`;
+  s.style.opacity = (0.4 + Math.random() * 0.6).toFixed(2);
+  snow.appendChild(s);
+}
+
 document.getElementById("dialog-close").addEventListener("click", () => dialog.close());
 dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
