@@ -20,9 +20,8 @@ const doors = [
 <p>Decke, Kissen, Handy aus. Kerzen an. Wir lassen es uns gut gehen.</p>` },
   { day: 3,  time: "day",     title: "Türchen 3",  ...base,
     image: "img/03.jpg", font: "Chewy", color: "#fff8ea",
-    content: `<p>Weihnachtsmission: Mitsch wird zum Santa-Helfer ausgebildet. Und dafür braucht er einen Trick, der was taugt.</p>
-<p>Trick der Wahl: eine Walnuss in einen Schuh legen. Nicht fressen, nicht verlieren — ablegen. Erst mit deiner Hand, dann nur mit deinem Wort, dann ganz ohne. Immer schön langsam, und nach jedem Schritt gibt es etwas Gutes.</p>
-<p>Bis Weihnachten soll er das können. Foto-Beweis erwünscht.</p>` },
+    content: `<p>Heute bekommst du von mir eine Weihnachtsmission: Mitsch wird zum Santa-Helfer ausgebildet. Und dafür braucht er einen Trick, der was taugt.</p>
+<p>Der Trick: Er muss eine Walnuss in einen Schuh legen. Bis Weihnachten soll er das können. Video-Beweis erwünscht :-)</p>` },
   { day: 4,  time: "day",     title: "Türchen 4",  ...base,
     image: "img/04.jpg", font: "Nunito", color: "#fff8ea",
     content: `<p>Heute fahren wir auf den Töpfermarkt nach Thurnau. Zwischen allen Ständen suchen wir zwei Tassen aus — unsere Morgenkaffee-Tassen, für alle weiteren Morgen.</p>
