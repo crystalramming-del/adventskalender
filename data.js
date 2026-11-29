@@ -26,7 +26,10 @@ const doors = [
     image: "img/04.jpg", font: "Nunito", color: "#fff8ea",
     content: `<p>Heute fahren wir auf den Töpfermarkt nach Thurnau. Zwischen allen Ständen suchen wir zwei Tassen aus — unsere Morgenkaffee-Tassen, für alle weiteren Morgen.</p>
 <p>Und danach: Glühwein, während wir uns schon auf den ersten Kaffee freuen.</p>` },
-  { day: 5,  time: "day",     title: "Türchen 5",  ...base },
+  { day: 5,  time: "day",     title: "Türchen 5",  ...base,
+    image: "img/05.jpg", font: "Caveat", color: "#fff8ea",
+    content: `<p>Heute: Winterpicknick.</p>
+<p>Zieh dich warm an. Sehr warm. So warm, dass dir im Schnee nichts fehlt.</p>` },
   { day: 6,  time: "evening", title: "Türchen 6",  ...base },
   { day: 7,  time: "day",     title: "Türchen 7",  ...base },
   { day: 8,  time: "evening", title: "Türchen 8",  ...base },
