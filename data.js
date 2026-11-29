@@ -25,7 +25,7 @@ const doors = [
   { day: 4,  time: "day",     title: "Türchen 4",  ...base,
     image: "img/04.jpg", font: "Nunito", color: "#fff8ea",
     content: `<p>Heute fahren wir auf den Töpfermarkt nach Thurnau. Zwischen allen Ständen suchen wir zwei Tassen aus — unsere Morgenkaffee-Tassen, für alle weiteren Morgen.</p>
-<p>Gemeinsam aussuchen, in die Hand nehmen, gegeneinander halten, sich entscheiden. Und danach: Glühwein, während wir uns schon auf den ersten Kaffee freuen.</p>` },
+<p>Und danach: Glühwein, während wir uns schon auf den ersten Kaffee freuen.</p>` },
   { day: 5,  time: "day",     title: "Türchen 5",  ...base },
   { day: 6,  time: "evening", title: "Türchen 6",  ...base },
   { day: 7,  time: "day",     title: "Türchen 7",  ...base },
