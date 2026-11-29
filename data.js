@@ -26,7 +26,7 @@ const doors = [
 <p>Der Trick: Er muss eine Walnuss in einen Schuh legen. Bis Weihnachten soll er das können. Video-Beweis erwünscht :-)</p>` },
   { day: 5,  time: "day",     title: "Türchen 5", ...base,
     image: "img/05.jpg", font: "Nunito", color: "#fff8ea",
-    content: `<p>Heute fahren wir auf den Töpfermarkt nach Thurnau. Zwischen allen Ständen suchen wir zwei Tassen aus — unsere Morgenkaffee-Tassen, für alle weiteren Morgen.</p>
+    content: `<p>Endlich, nach zwei Jahren klappt es: Heute fahren wir auf den Töpfermarkt nach Thurnau. Zwischen allen Ständen suchen wir zwei Tassen aus — unsere Morgenkaffee-Tassen, für alle weiteren Morgen.</p>
 <p>Und danach: Glühwein, während wir uns schon auf den ersten Kaffee freuen.</p>` },
   { day: 6,  time: "day",     title: "Türchen 6", ...base,
     image: "img/06.jpg", font: "Caveat", color: "#fff8ea",
