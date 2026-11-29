@@ -18,8 +18,15 @@ const doors = [
     content: `<p>Heute Abend wird es warm: Glühwein im Topf, Kerzen ringsum, Räucherwerk in der Schale, und wir lesen Märchen.</p>
 <p>Ich mache das alles fertig: Glühwein, Plätzchen, Kerzen, Märchenauswahl. Du musst nur nichts tun außer da sein und dich warm machen lassen.</p>
 <p>Decke, Kissen, Handy aus. Kerzen an. Wir lassen es uns gut gehen.</p>` },
-  { day: 3,  time: "day",     title: "Türchen 3",  ...base },
-  { day: 4,  time: "evening", title: "Türchen 4",  ...base },
+  { day: 3,  time: "day",     title: "Türchen 3",  ...base,
+    image: "img/03.jpg", font: "Chewy", color: "#fff8ea",
+    content: `<p>Weihnachtsmission: Mitsch wird zum Santa-Helfer ausgebildet. Und dafür braucht er einen Trick, der was taugt.</p>
+<p>Trick der Wahl: eine Walnuss in einen Schuh legen. Nicht fressen, nicht verlieren — ablegen. Erst mit deiner Hand, dann nur mit deinem Wort, dann ganz ohne. Immer schön langsam, und nach jedem Schritt gibt es etwas Gutes.</p>
+<p>Bis Weihnachten soll er das können. Foto-Beweis erwünscht.</p>` },
+  { day: 4,  time: "day",     title: "Türchen 4",  ...base,
+    image: "img/04.jpg", font: "Nunito", color: "#fff8ea",
+    content: `<p>Heute fahren wir auf den Töpfermarkt nach Thurnau. Zwischen allen Ständen suchen wir zwei Tassen aus — unsere Morgenkaffee-Tassen, für alle weiteren Morgen.</p>
+<p>Gemeinsam aussuchen, in die Hand nehmen, gegeneinander halten, sich entscheiden. Und danach: Glühwein, während wir uns schon auf den ersten Kaffee freuen.</p>` },
   { day: 5,  time: "day",     title: "Türchen 5",  ...base },
   { day: 6,  time: "evening", title: "Türchen 6",  ...base },
   { day: 7,  time: "day",     title: "Türchen 7",  ...base },
