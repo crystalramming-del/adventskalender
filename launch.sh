@@ -1,4 +1,16 @@
 #!/usr/bin/env bash
 # launch.sh — Adventskalender im LAN erreichbar (Handy im selben WLAN)
+# Start: einmal git pull; danach holt der Server alle 60 s frische Commits,
+# damit das Handy nach einem push nur neu laden muss.
 cd "$(dirname "$0")"
-python3 -m http.server 8085 --bind 0.0.0.0
+
+git pull --ff-only >/dev/null 2>&1 &
+
+(
+  while true; do
+    sleep 60
+    git pull --ff-only >/dev/null 2>&1
+  done
+) &
+
+python3 serve.py
