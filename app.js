@@ -18,6 +18,7 @@ for (const door of doors) {
   btn.addEventListener("click", () => {
     dialogTitle.textContent = door.title;
     dialogBody.innerHTML = door.content || '<div class="tease">Hey, nicht schummeln! ❄</div>';
+    dialog.classList.toggle("tease-mode", !door.content);
     dialog.style.setProperty("--door-bg", door.image ? `url("${door.image}")` : "");
     dialog.style.setProperty("--door-font", door.font ? `"${door.font}", cursive` : "");
     dialog.style.setProperty("--door-color", door.color || "");

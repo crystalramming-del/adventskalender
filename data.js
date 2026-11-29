@@ -8,7 +8,7 @@ const PLACEHOLDER = "";
 const base = { content: PLACEHOLDER, image: "", font: "", color: "" };
 const doors = [
   // Türchen 1 Bild: "Christmas bokeh" (Giuseppe Milo), CC BY 2.0, Wikimedia Commons — Credit unsichtbar (CREDITS.md)
-  { day: 1,  time: "evening", title: "Türchen 1 – Stadt.Land.Fluss", ...base,
+  { day: 1,  time: "evening", title: "Türchen 1", ...base,
     image: "img/01.jpg", font: "Caveat", color: "#ffe9c9",
     content: `<p>Auch für diesen Advent habe ich einen kleinen besonderen Kalender für dich: kein Glitzer im Papier, keine Socken in Schleifen — sondern Stunden. Kleine, große, gemeinsame. Vierundzwanzig Türen, hinter denen immer dasselbe steht: wir zwei.</p>
 <p>Heute öffnen wir es mit einem Spiel. Stadt.Land.Fluss — aber weihnachtsgezupft: Bescherungssätze, die man besser nicht sagt, Lieder, Geschenke, die niemand braucht, Dinge, die in Santas Sack nicht hineingehören, und alles, was unser Fest crushen würde.</p>
@@ -35,6 +35,6 @@ const doors = [
   { day: 21, time: "day",     title: "Türchen 21", ...base },
   { day: 22, time: "evening", title: "Türchen 22", ...base },
   { day: 23, time: "day",     title: "Türchen 23", ...base },
-  { day: 24, time: "evening", title: "Türchen 24 – Heiligabend", ...base },
+  { day: 24, time: "evening", title: "Türchen 24", ...base },
 ];
 if (typeof module !== "undefined") module.exports = { doors }; // für node check.js; Browser ignoriert das

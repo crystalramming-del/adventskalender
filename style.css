@@ -143,21 +143,19 @@ dialog::backdrop { background: rgba(10, 14, 20, 0.78); backdrop-filter: blur(3px
   }
 }
 dialog h2 {
-  font-family: var(--door-font, var(--font-festive)); font-weight: 700;
+  font-family: var(--font-festive); font-weight: 700;
   color: var(--door-color, #fff8ea); margin-bottom: 12px; font-size: clamp(1.8rem, 3.4vw, 2.2rem);
   text-shadow: 0 2px 4px rgba(23, 38, 54, 0.95), 0 0 14px rgba(23, 38, 54, 0.8);
 }
 dialog p { margin: 0 0 10px; }
-/* Lesbarkeit: halbtransparenter Träger hinter dem Fenstertext */
-#dialog-body, dialog h2 {
+/* Lesbarkeit: ein halbtransparenter Träger für Überschrift + Text */
+.dialog-card {
   background: rgba(12, 18, 28, 0.72);
   backdrop-filter: blur(5px);
-  border-radius: 14px;
-  padding: 16px 18px;
+  border-radius: 16px;
+  padding: 18px 20px;
   border: 1px solid rgba(255, 244, 224, 0.28);
 }
-dialog h2 { margin-bottom: 10px; }
-#dialog-body { margin-top: 10px; }
 dialog a { color: #ffd28f; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 /* Platzhalter-Spruch: lustige Schrift */
 .tease {
@@ -167,8 +165,10 @@ dialog a { color: #ffd28f; font-weight: 600; text-decoration: underline; text-un
   color: #fff8ea;
   text-shadow: 0 3px 0 rgba(23, 38, 54, 0.9), 0 0 22px rgba(255, 214, 150, 0.55);
   animation: wiggle 1.6s ease-in-out infinite;
-  margin-top: 22vh;
+  margin-top: 28px;
 }
+/* Platzhalter: Karte optisch zentriert statt leerer Fläche */
+dialog.tease-mode .dialog-card { margin-top: 14vh; }
 @keyframes wiggle {
   0%, 100% { transform: rotate(-2deg) scale(1); }
   50%      { transform: rotate(2deg) scale(1.04); }
