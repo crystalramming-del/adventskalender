@@ -12,6 +12,8 @@ for (let d = 1; d <= 24; d++) {
   if (!door.title || !door.title.trim()) failures.push(`Türchen ${d}: title leer`);
   if (door.content && !door.image) failures.push(`Türchen ${d}: content gefüllt aber image leer`);
   if (door.image && !fs.existsSync(door.image)) failures.push(`Türchen ${d}: Bilddatei fehlt: ${door.image}`);
+  if (door.content && /cc[- ]by|creative commons|wikimedia commons|bild:/i.test(door.content))
+    failures.push(`Türchen ${d}: Bild-Credit im sichtbaren Content (gehört in CREDITS.md)`);
 }
 if (failures.length) { console.error("FAIL\n" + failures.join("\n")); process.exit(1); }
 console.log(`OK: 24 Türchen, ${doors.filter((d) => d.time === "day").length} Tag / ${doors.filter((d) => d.time === "evening").length} Abend`);

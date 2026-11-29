@@ -7,12 +7,12 @@
 const PLACEHOLDER = "";
 const base = { content: PLACEHOLDER, image: "", font: "", color: "" };
 const doors = [
+  // Türchen 1 Bild: "Christmas bokeh" (Giuseppe Milo), CC BY 2.0, Wikimedia Commons — Credit unsichtbar (CREDITS.md)
   { day: 1,  time: "evening", title: "Türchen 1 – Stadt.Land.Fluss", ...base,
     image: "img/01.jpg", font: "Caveat", color: "#ffe9c9",
-    content: `<p>Für diesen Advent habe ich dir etwas gebastelt, das kein Kalender sein sollte wie alle anderen: kein Glitzer im Papier, keine Socken in Schleifen — sondern Stunden. Kleine, große, gemeinsame. Vierundzwanzig Türen, hinter denen immer dasselbe steht: wir zwei.</p>
-<p>Heute öffnen wir es mit einem Spiel. Stadt.Land.Fluss — aber weihnachtsgezupft: Bescherungssätze, die man besser nicht sagt, Lieder, Geschenke, die niemand braucht, Dinge, die in Santas Sack nicht hineingehören, und alles, was unser Fest crushen würde. Sechs Spalten, zwei Herzen, ein Buchstabe pro Runde.</p>
-<p>Die Vorlage liegt zum Ausdrucken bereit: <a href="stadt-land-fluss.pdf">stadt-land-fluss.pdf</a> (A4, quer). Wer eine Zeile voll hat, bekommt pro Eintrag einen Kuss. Wer schummelt, spült den Abwasch.</p>
-<p style="font-size:.72em;opacity:.7">Hintergrund: „Christmas bokeh“, Giuseppe Milo, CC BY 2.0, Wikimedia Commons</p>` },
+    content: `<p>Auch für diesen Advent habe ich einen kleinen besonderen Kalender für dich: kein Glitzer im Papier, keine Socken in Schleifen — sondern Stunden. Kleine, große, gemeinsame. Vierundzwanzig Türen, hinter denen immer dasselbe steht: wir zwei.</p>
+<p>Heute öffnen wir es mit einem Spiel. Stadt.Land.Fluss — aber weihnachtsgezupft: Bescherungssätze, die man besser nicht sagt, Lieder, Geschenke, die niemand braucht, Dinge, die in Santas Sack nicht hineingehören, und alles, was unser Fest crushen würde.</p>
+<p>Die Vorlage liegt zum Ausdrucken bereit: <a href="stadt-land-fluss.pdf">stadt-land-fluss.pdf</a> (A4, quer). Wer verliert, macht heute den Abwasch.</p>` },
   { day: 2,  time: "evening", title: "Türchen 2",  ...base },
   { day: 3,  time: "day",     title: "Türchen 3",  ...base },
   { day: 4,  time: "evening", title: "Türchen 4",  ...base },

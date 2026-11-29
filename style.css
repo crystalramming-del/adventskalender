@@ -144,6 +144,19 @@ dialog h2 {
   text-shadow: 0 2px 4px rgba(23, 38, 54, 0.95), 0 0 14px rgba(23, 38, 54, 0.8);
 }
 dialog p { margin: 0 0 10px; }
+/* Lesbarkeit: halbtransparenter Träger hinter dem Fenstertext */
+#dialog-body, dialog h2 {
+  background: rgba(15, 22, 32, 0.55);
+  backdrop-filter: blur(4px);
+  border-radius: 14px;
+  padding: 14px 16px;
+  border: 1px solid rgba(255, 244, 224, 0.22);
+}
+dialog h2 { margin-bottom: 10px; }
+#dialog-body { margin-top: 10px; }
+@media (max-width: 639px) {
+  #dialog-body, dialog h2 { background: rgba(15, 22, 32, 0.62); }
+}
 dialog a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 /* Platzhalter-Spruch: lustige Schrift */
 .tease {
