@@ -13,7 +13,11 @@ const doors = [
     content: `<p>Auch für diesen Advent habe ich einen kleinen besonderen Kalender für dich: kein Glitzer im Papier, keine Socken in Schleifen — sondern Stunden. Kleine, große, gemeinsame. Vierundzwanzig Türen, hinter denen immer dasselbe steht: wir zwei.</p>
 <p>Heute öffnen wir es mit einem Spiel. Stadt.Land.Fluss — aber weihnachtsgezupft: Bescherungssätze, die man besser nicht sagt, Lieder, Geschenke, die niemand braucht, Dinge, die in Santas Sack nicht hineingehören, und alles, was unser Fest crushen würde.</p>
 <p>Die Vorlage liegt zum Ausdrucken bereit: <a href="stadt-land-fluss.pdf">stadt-land-fluss.pdf</a>. Wer verliert, macht heute den Abwasch.</p>` },
-  { day: 2,  time: "evening", title: "Türchen 2",  ...base },
+  { day: 2,  time: "evening", title: "Türchen 2",  ...base,
+    image: "img/02.jpg", font: "Caveat", color: "#ffe9c9",
+    content: `<p>Heute Abend wird es warm: Glühwein im Topf, Kerzen ringsum, Räucherwerk in der Schale, und wir lesen Märchen. Nicht die von früher — neue, alte, egal. Hauptsache, jemand liest vor.</p>
+<p>Der Glühwein kommt von dir, die Märchen suche ich raus. Damit am Abend nichts fehlt, liegt die Vorbereitung als Liste zum Abhaken bereit: <a href="gluehwein-vorbereitung.pdf">gluehwein-vorbereitung.pdf</a>.</p>
+<p>Decke, Kissen, Handy aus. Kerzen an. Wir lassen es uns gut gehen.</p>` },
   { day: 3,  time: "day",     title: "Türchen 3",  ...base },
   { day: 4,  time: "evening", title: "Türchen 4",  ...base },
   { day: 5,  time: "day",     title: "Türchen 5",  ...base },
