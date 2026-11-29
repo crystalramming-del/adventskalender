@@ -17,7 +17,7 @@ for (const door of doors) {
     `<span class="num">${door.day}</span>`;
   btn.addEventListener("click", () => {
     dialogTitle.textContent = door.title;
-    dialogBody.innerHTML = door.content;
+    dialogBody.innerHTML = door.content || '<div class="tease">Hey, nicht schummeln! ❄</div>';
     dialog.showModal();
     if (!opened.has(door.day)) {
       opened.add(door.day);

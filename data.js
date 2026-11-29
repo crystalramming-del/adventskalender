@@ -1,7 +1,7 @@
 // data.js — zentrale Kalenderdaten. tagfüllung: content pro Türchen ersetzen.
 // time: "day" = Sonne (tagsüber öffnen), "evening" = Mond (abends öffnen).
-// content: HTML-string; <p>...</p> erlaubt. Platzhalter bleibt bis zur Stichpunkt-Füllung.
-const PLACEHOLDER = "<p>Noch offen – hier erscheint der Text, sobald er eingetragen ist.</p>";
+// content: HTML-string; <p>...</p> erlaubt. leer = Platzhalter "Hey, nicht schummeln!" (app.js)
+const PLACEHOLDER = "";
 const doors = [
   { day: 1,  time: "day",     title: "Türchen 1",  content: PLACEHOLDER },
   { day: 2,  time: "evening", title: "Türchen 2",  content: PLACEHOLDER },
