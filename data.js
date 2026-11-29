@@ -12,7 +12,7 @@ const doors = [
     image: "img/01.jpg", font: "Caveat", color: "#ffe9c9",
     content: `<p>Auch für diesen Advent habe ich einen kleinen besonderen Kalender für dich: kein Glitzer im Papier, keine Socken in Schleifen — sondern Stunden. Kleine, große, gemeinsame. Vierundzwanzig Türen, hinter denen immer dasselbe steht: wir zwei.</p>
 <p>Heute öffnen wir es mit einem Spiel. Stadt.Land.Fluss — aber weihnachtsgezupft: Bescherungssätze, die man besser nicht sagt, Lieder, Geschenke, die niemand braucht, Dinge, die in Santas Sack nicht hineingehören, und alles, was unser Fest crushen würde.</p>
-<p>Die Vorlage liegt zum Ausdrucken bereit: <a href="stadt-land-fluss.pdf">stadt-land-fluss.pdf</a> (A4, quer). Wer verliert, macht heute den Abwasch.</p>` },
+<p>Die Vorlage liegt zum Ausdrucken bereit: <a href="stadt-land-fluss.pdf">stadt-land-fluss.pdf</a>. Wer verliert, macht heute den Abwasch.</p>` },
   { day: 2,  time: "evening", title: "Türchen 2",  ...base },
   { day: 3,  time: "day",     title: "Türchen 3",  ...base },
   { day: 4,  time: "evening", title: "Türchen 4",  ...base },
