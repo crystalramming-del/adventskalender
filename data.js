@@ -16,7 +16,7 @@ const doors = [
   { day: 2,  time: "evening", title: "Türchen 2",  ...base,
     image: "img/02.jpg", font: "Caveat", color: "#ffe9c9",
     content: `<p>Heute Abend wird es warm: Glühwein im Topf, Kerzen ringsum, Räucherwerk in der Schale, und wir lesen Märchen. Nicht die von früher — neue, alte, egal. Hauptsache, jemand liest vor.</p>
-<p>Der Glühwein kommt von dir, die Märchen suche ich raus. Damit am Abend nichts fehlt, liegt die Vorbereitung als Liste zum Abhaken bereit: <a href="gluehwein-vorbereitung.pdf">gluehwein-vorbereitung.pdf</a>.</p>
+<p>Ich mache das alles fertig: Glühwein, Plätzchen, Kerzen, Märchenauswahl. Du musst nur nichts tun außer da sein und dich warm machen lassen.</p>
 <p>Decke, Kissen, Handy aus. Kerzen an. Wir lassen es uns gut gehen.</p>` },
   { day: 3,  time: "day",     title: "Türchen 3",  ...base },
   { day: 4,  time: "evening", title: "Türchen 4",  ...base },
