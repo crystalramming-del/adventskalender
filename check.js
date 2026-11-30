@@ -15,5 +15,27 @@ for (let d = 1; d <= 24; d++) {
   if (door.content && /cc[- ]by|creative commons|wikimedia commons|bild:/i.test(door.content))
     failures.push(`Türchen ${d}: Bild-Credit im sichtbaren Content (gehört in CREDITS.md)`);
 }
+// Datum-Gating (app.js) — Türchen N erst am N. Dezember, tagsüber ab 6, abends ab 18 Uhr.
+const { openState } = require("./app.js");
+const D = (m, d, h) => new Date(2026, m - 1, d, h, 0, 0);
+const gateCases = [
+  [1, 11, 30, 12, false], // Nov: noch zu früh
+  [1, 12, 1, 5, false],   // Türchen 1 (evening) erst ab 18 Uhr
+  [1, 12, 1, 18, true],
+  [4, 12, 4, 5, false, "day"],      // tagsüber-Türchen erst ab 6 Uhr
+  [4, 12, 4, 6, true, "day"],
+  [2, 12, 2, 17, false, "evening"], // abends-Türchen erst ab 18 Uhr
+  [2, 12, 2, 18, true, "evening"],
+  [5, 12, 4, 23, false],  // morgen, noch nicht dran
+  [5, 12, 5, 6, true],
+  [5, 12, 24, 9, true],   // vorbei -> nachholbar
+  [5, 1, 3, 9, true],     // Januar bis 15. -> nachholbar
+  [24, 2, 1, 9, false],   // Februar -> wieder zu früh
+];
+for (const [day, m, d, h, want, time] of gateCases) {
+  const door = { day, time: time || doors.find((x) => x.day === day).time };
+  const got = openState(door, D(m, d, h)).open;
+  if (got !== want) failures.push(`Gating Türchen ${day} (${m}.${d}, ${h} Uhr): offen=${got}, erwartet ${want}`);
+}
 if (failures.length) { console.error("FAIL\n" + failures.join("\n")); process.exit(1); }
 console.log(`OK: 24 Türchen, ${doors.filter((d) => d.time === "day").length} Tag / ${doors.filter((d) => d.time === "evening").length} Abend`);

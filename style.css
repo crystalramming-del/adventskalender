@@ -117,6 +117,21 @@ header h1::after { content: " ✦"; font-size: .55em; color: #ffd696; }
 }
 .chip.day     { background: rgba(255, 206, 140, 0.95); color: #6b4a12; }
 .chip.evening { background: rgba(240, 246, 252, 0.9);  color: #33506b; }
+/* noch nicht dran: vereister, blasser — kein Lift, kein Hüttenlicht */
+.door.locked {
+  background:
+    radial-gradient(circle at 30% 18%, rgba(255, 255, 255, 0.20), transparent 45%),
+    linear-gradient(150deg, #3b5570, #24384c 70%);
+  border-color: rgba(255, 244, 224, 0.35);
+  box-shadow: 0 6px 16px rgba(24, 40, 56, 0.35), inset 0 0 18px rgba(255, 255, 255, 0.06);
+  color: rgba(253, 246, 227, 0.6);
+}
+.door.locked .num { color: rgba(253, 246, 227, 0.62); text-shadow: none; }
+.door.locked:hover, .door.locked:focus-visible {
+  transform: none;
+  box-shadow: 0 6px 16px rgba(24, 40, 56, 0.35), inset 0 0 18px rgba(255, 255, 255, 0.06);
+}
+.chip.lock { background: rgba(155, 162, 174, 0.55); color: #24384c; font-size: .8rem; }
 
 dialog {
   border: 2px solid rgba(255, 244, 224, 0.75);
