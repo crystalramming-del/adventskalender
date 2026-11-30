@@ -13,17 +13,17 @@ const doors = [
     content: `<p>Auch für diesen Advent habe ich einen kleinen besonderen Kalender für dich: kein Glitzer im Papier, keine Socken in Schleifen — sondern Stunden. Kleine, große, gemeinsame. Vierundzwanzig Türen, hinter denen immer dasselbe steht: wir zwei.</p>
 <p>Heute öffnen wir es mit einem Spiel. Stadt.Land.Fluss — aber weihnachtsgezupft: Bescherungssätze, die man besser nicht sagt, Lieder, Geschenke, die niemand braucht, Dinge, die in Santas Sack nicht hineingehören, und alles, was unser Fest crushen würde.</p>
 <p>Die Vorlage liegt zum Ausdrucken bereit: <a href="stadt-land-fluss.pdf">stadt-land-fluss.pdf</a>. Wer verliert, macht heute den Abwasch.</p>` },
-  // Türchen 2: bewusst frei (Inhalt folgt)
-  { day: 2,  time: "evening", title: "Türchen 2", ...base },
+  { day: 2,  time: "day",     title: "Türchen 2", ...base,
+    image: "img/02.jpg", font: "Chewy", color: "#fff8ea",
+    content: `<p>Heute bekommst du von mir eine Weihnachtsmission: Mitsch wird zum Santa-Helfer ausgebildet. Und dafür braucht er einen Trick, der was taugt.</p>
+<p>Der Trick: Er muss eine Walnuss in einen Schuh legen. Bis Weihnachten soll er das können. Video-Beweis erwünscht :-)</p>` },
   { day: 3,  time: "evening", title: "Türchen 3", ...base,
     image: "img/03.jpg", font: "Caveat", color: "#ffe9c9",
     content: `<p>Heute Abend wird es warm: Glühwein im Topf, Kerzen ringsum, Räucherwerk in der Schale, und wir lesen Märchen.</p>
 <p>Ich mache das alles fertig: Glühwein, Plätzchen, Kerzen, Märchenauswahl. Du musst nur nichts tun außer da sein und dich warm machen lassen.</p>
 <p>Decke, Kissen, Handy aus. Kerzen an. Wir lassen es uns gut gehen.</p>` },
-  { day: 4,  time: "day",     title: "Türchen 4", ...base,
-    image: "img/04.jpg", font: "Chewy", color: "#fff8ea",
-    content: `<p>Heute bekommst du von mir eine Weihnachtsmission: Mitsch wird zum Santa-Helfer ausgebildet. Und dafür braucht er einen Trick, der was taugt.</p>
-<p>Der Trick: Er muss eine Walnuss in einen Schuh legen. Bis Weihnachten soll er das können. Video-Beweis erwünscht :-)</p>` },
+  // Türchen 4: bewusst frei (Inhalt folgt)
+  { day: 4,  time: "evening", title: "Türchen 4", ...base },
   { day: 5,  time: "day",     title: "Türchen 5", ...base,
     image: "img/05.jpg", font: "Nunito", color: "#fff8ea",
     content: `<p>Endlich, nach zwei Jahren klappt es: Heute fahren wir auf den Töpfermarkt nach Thurnau. Zwischen allen Ständen suchen wir zwei Tassen aus — unsere Morgenkaffee-Tassen, für alle weiteren Morgen.</p>
