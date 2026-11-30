@@ -1,7 +1,8 @@
 {
   "name": "Schatzis Adventskalender 2026",
   "short_name": "Adventskalender",
-  "start_url": "/",
+  "start_url": "https://crystalramming-del.github.io/adventskalender/",
+  "scope": "https://crystalramming-del.github.io/adventskalender/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#16202c",
