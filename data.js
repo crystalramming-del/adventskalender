@@ -22,8 +22,12 @@ const doors = [
     content: `<p>Heute Abend wird es warm: Glühwein im Topf, Kerzen ringsum, Räucherwerk in der Schale, und wir lesen Märchen.</p>
 <p>Ich mache das alles fertig: Glühwein, Plätzchen, Kerzen, Märchenauswahl. Du musst nur nichts tun außer da sein und dich warm machen lassen.</p>
 <p>Decke, Kissen, Handy aus. Kerzen an. Wir lassen es uns gut gehen.</p>` },
-  // Türchen 4: bewusst frei (Inhalt folgt)
-  { day: 4,  time: "evening", title: "Türchen 4", ...base },
+  // Türchen 4: Wald-Gassirunde, Räuchersachen sammeln, abends gemeinsam verräuchern
+  { day: 4,  time: "day",     title: "Türchen 4", ...base,
+    image: "img/04.jpg", font: "Nunito", color: "#fff8ea",
+    content: `<p>Heute ist die Gassirunde gleichzeitig unsere Sammelrunde: Wir gehen durch den Wald und suchen Räuchersachen — Tannennadeln, Zapfen, Rinde, alles, was uns gefällt.</p>
+<p>Mitsch darf zeigen, wo er am liebsten schnüffelt. Wir nehmen mit, was wir finden, und tragen es nach Hause.</p>
+<p>Abends verräuchern wir die Sammlung zusammen: Schale an, Kerze drunter, und wir schauen, wie der Wald riecht, wenn er warm wird.</p>` },
   { day: 5,  time: "day",     title: "Türchen 5", ...base,
     image: "img/05.jpg", font: "Nunito", color: "#fff8ea",
     content: `<p>Endlich, nach zwei Jahren klappt es: Heute fahren wir auf den Töpfermarkt nach Thurnau. Zwischen allen Ständen suchen wir zwei Tassen aus — unsere Morgenkaffee-Tassen, für alle weiteren Morgen.</p>

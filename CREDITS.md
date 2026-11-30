@@ -5,6 +5,7 @@
 | 1 | img/01.jpg | Christmas bokeh | Giuseppe Milo | CC BY 2.0 (Wikimedia Commons) |
 | 2 | img/02.jpg | Dog with treat (Hund balanciert Leckerli) | pbump (Flickr) | CC BY-SA 2.0 (Wikimedia Commons) |
 | 3 | img/03.jpg | Glühwein am offenen Feuer (Mulled wine made on the brazier) | Alex Tang | CC BY 4.0 (Wikimedia Commons), bearbeitet (Aufhellung) |
+| 4 | img/04.jpg | Picturesque path in the winter forest | AS Photography from Poland | CC BY 4.0 (Wikimedia Commons) |
 | 5 | img/05.jpg | Töpfermarkt-Schild (Benneckenstein — nur Atmosphäre, kein Thurnau-Foto) | Goldmull | CC BY-SA 4.0 (Wikimedia Commons) |
 | 6 | img/06.jpg | Picnic Table in Snow | WindBorneListener | CC0 (Wikimedia Commons) |
 
