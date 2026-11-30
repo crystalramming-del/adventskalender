@@ -4,12 +4,12 @@
 # damit das Handy nach einem push nur neu laden muss.
 cd "$(dirname "$0")"
 
-git pull --ff-only >/dev/null 2>&1 &
+git pull --ff-only github master >/dev/null 2>&1 &
 
 (
   while true; do
     sleep 60
-    git pull --ff-only >/dev/null 2>&1
+    git pull --ff-only github master >/dev/null 2>&1
   done
 ) &
 
