@@ -37,5 +37,11 @@ for (const [day, m, d, h, want, time] of gateCases) {
   const got = openState(door, D(m, d, h)).open;
   if (got !== want) failures.push(`Gating Türchen ${day} (${m}.${d}, ${h} Uhr): offen=${got}, erwartet ${want}`);
 }
+// Vorschau-Flag: offenes neues Türchen ist während der Arbeit ok, muss VOR dem push raus.
+if (openState({ day: 9, time: "day", preview: true }, D(11, 30, 12)).open !== true)
+  failures.push("preview:true muss das Türchen öffnen");
+if (process.env.PUSH)
+  for (const door of doors)
+    if (door.preview) failures.push(`Türchen ${door.day}: preview:true ist noch gesetzt — vor dem push entfernen (sperren)`);
 if (failures.length) { console.error("FAIL\n" + failures.join("\n")); process.exit(1); }
 console.log(`OK: 24 Türchen, ${doors.filter((d) => d.time === "day").length} Tag / ${doors.filter((d) => d.time === "evening").length} Abend`);

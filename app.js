@@ -16,7 +16,9 @@ function now() {
 }
 
 // openState: { open, reason } — reason: "heute" | "nachzuholen" | "noch-zu-frueh"
+// door.preview: true => Türchen ist offen (neues Türchen ansehen/ändern), VOR dem push wieder entfernen.
 function openState(door, t) {
+  if (door.preview) return { open: true, reason: "heute" };
   const month = t.getMonth() + 1, date = t.getDate();
   if (month !== 12) {
     // Januar 1.–15.: nach Weihnachten, alles nachholbar. Februar–November: noch zu früh.
