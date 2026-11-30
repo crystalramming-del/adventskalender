@@ -64,24 +64,15 @@ header h1::after { content: " ✦"; font-size: .55em; color: #ffd696; }
   margin: 0 auto;
   position: relative;
   z-index: 1;
-  padding: 14px;
-  border-radius: 22px;
-  background: rgba(30, 48, 64, 0.35);      /* frostartige Glasfläche über dem Foto */
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  box-shadow: 0 12px 40px rgba(20, 32, 44, 0.35);
-  backdrop-filter: blur(2px);
 }
 @media (min-width: 640px) { #grid { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
 
 .door {
   position: relative;
   aspect-ratio: 1 / 1;
-  border: 2px solid rgba(255, 244, 224, 0.75);
-  border-radius: 18px;
-  background:
-    radial-gradient(circle at 30% 18%, rgba(255, 255, 255, 0.35), transparent 45%),
-    linear-gradient(150deg, #4a6b85, #2b4761 70%);      /* vereiste Fensterchen statt Knallrot */
-  box-shadow: 0 8px 22px rgba(24, 40, 56, 0.4), inset 0 0 22px rgba(255, 255, 255, 0.12);
+  border: 2px solid rgba(232, 200, 122, 0.55);   /* gelber Rahmen, wie vorher */
+  border-radius: 14px;
+  background: transparent;                        /* kein dunkler Träger hinter den Fensterchen */
   color: var(--snow);
   cursor: pointer;
   transition: transform .18s ease, box-shadow .18s ease;
@@ -90,21 +81,17 @@ header h1::after { content: " ✦"; font-size: .55em; color: #ffd696; }
 .door .num {
   font-family: var(--font-festive); font-weight: 700;
   font-size: clamp(2rem, 4vw, 2.7rem);
-  color: #fdf6e3; text-shadow: 0 2px 10px rgba(30, 48, 64, 0.6);
+  color: #fff8ea; text-shadow: 0 2px 6px rgba(23, 38, 54, 0.85), 0 0 14px rgba(23, 38, 54, 0.7);
   display: block; margin-top: 10px;
 }
 .door:hover, .door:focus-visible {
-  transform: translateY(-4px) rotate(-1.5deg) scale(1.03);
-  box-shadow: 0 14px 30px rgba(232, 178, 106, 0.45), inset 0 0 22px rgba(255, 255, 255, 0.15);
+  transform: translateY(-3px);
+  border-color: rgba(255, 214, 150, 0.95);
+  box-shadow: 0 6px 18px rgba(200, 55, 55, 0.35);
   outline: none;
 }
-/* geöffnetes Türchen: warmes Hüttenlicht scheint heraus */
-.door.opened {
-  background:
-    radial-gradient(circle at 50% 45%, rgba(255, 208, 138, 0.65), transparent 58%),
-    linear-gradient(150deg, #5a6f86, #33506b 75%);
-  border-color: rgba(255, 214, 150, 0.95);
-}
+/* geöffnetes Türchen: hellerer gelber Rahmen + Funke */
+.door.opened { border-color: #ffd696; }
 .door.opened::after {
   content: "✦"; position: absolute; bottom: 8px; right: 10px;
   color: #ffd696; font-size: 1rem;
@@ -113,25 +100,13 @@ header h1::after { content: " ✦"; font-size: .55em; color: #ffd696; }
   position: absolute; top: 9px; left: 9px;
   width: 28px; height: 28px; border-radius: 50%;
   display: grid; place-items: center; font-size: 1rem;
-  border: 1px solid rgba(255, 255, 255, 0.5);
 }
-.chip.day     { background: rgba(255, 206, 140, 0.95); color: #6b4a12; }
-.chip.evening { background: rgba(240, 246, 252, 0.9);  color: #33506b; }
-/* noch nicht dran: vereister, blasser — kein Lift, kein Hüttenlicht */
-.door.locked {
-  background:
-    radial-gradient(circle at 30% 18%, rgba(255, 255, 255, 0.20), transparent 45%),
-    linear-gradient(150deg, #3b5570, #24384c 70%);
-  border-color: rgba(255, 244, 224, 0.35);
-  box-shadow: 0 6px 16px rgba(24, 40, 56, 0.35), inset 0 0 18px rgba(255, 255, 255, 0.06);
-  color: rgba(253, 246, 227, 0.6);
-}
-.door.locked .num { color: rgba(253, 246, 227, 0.62); text-shadow: none; }
-.door.locked:hover, .door.locked:focus-visible {
-  transform: none;
-  box-shadow: 0 6px 16px rgba(24, 40, 56, 0.35), inset 0 0 18px rgba(255, 255, 255, 0.06);
-}
-.chip.lock { background: rgba(155, 162, 174, 0.55); color: #24384c; font-size: .8rem; }
+.chip.day     { background: rgba(232, 200, 122, 0.3);  color: var(--gold); }
+.chip.evening { background: rgba(155, 162, 174, 0.3);  color: #dfe7f0; }
+/* noch nicht dran: blasse Zahlen, blasser Rahmen — kein Extrahintergrund */
+.door.locked { border-color: rgba(232, 200, 122, 0.28); color: rgba(253, 246, 227, 0.65); }
+.door.locked .num { color: rgba(253, 246, 227, 0.66); text-shadow: 0 2px 6px rgba(23, 38, 54, 0.7); }
+.door.locked:hover, .door.locked:focus-visible { transform: none; box-shadow: none; }
 
 dialog {
   border: 2px solid rgba(255, 244, 224, 0.75);

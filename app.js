@@ -30,8 +30,8 @@ function openState(door, t) {
 }
 
 function lockText(door) {
-  const zeit = door.time === "evening" ? "abends ab " + GATE.evening + " Uhr" : "tagsüber ab " + GATE.day + " Uhr";
-  return `Türchen ${door.day} öffnet am ${door.day}. Dezember — ${zeit}.`;
+  const zeit = door.time === "evening" ? "abends" : "tagsüber";
+  return `Türchen ${door.day} öffnet am ${door.day}. Dezember ${zeit}.`;
 }
 
 if (typeof module !== "undefined") module.exports = { openState, lockText, GATE }; // für node check.js; Browser ignoriert das
@@ -49,9 +49,7 @@ if (typeof document !== "undefined") {
     const btn = document.createElement("button");
     btn.className = "door" + (opened.has(door.day) ? " opened" : "") + (state.open ? "" : " locked");
     btn.dataset.day = door.day;
-    btn.innerHTML =
-      `<span class="chip ${state.open ? door.time : "lock"}">${state.open ? ICONS[door.time] : "🔒"}</span>` +
-      `<span class="num">${door.day}</span>`;
+    btn.innerHTML = `<span class="chip ${door.time}">${ICONS[door.time]}</span><span class="num">${door.day}</span>`;
     btn.addEventListener("click", () => {
       dialogTitle.textContent = door.title;
       if (!state.open) {
