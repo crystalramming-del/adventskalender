@@ -72,7 +72,10 @@ header h1::after { content: " ✦"; font-size: .55em; color: #ffd696; }
   aspect-ratio: 1 / 1;
   border: 2px solid rgba(232, 200, 122, 0.55);   /* gelber Rahmen, wie vorher */
   border-radius: 14px;
-  background: transparent;                        /* kein dunkler Träger hinter den Fensterchen */
+  background:                                     /* eingefärbtes Fensterchen, ohne dunkles Panel dahinter */
+    radial-gradient(circle at 30% 18%, rgba(255, 255, 255, 0.35), transparent 45%),
+    linear-gradient(150deg, #4a6b85, #2b4761 70%);
+  box-shadow: 0 8px 22px rgba(24, 40, 56, 0.4), inset 0 0 22px rgba(255, 255, 255, 0.12);
   color: var(--snow);
   cursor: pointer;
   transition: transform .18s ease, box-shadow .18s ease;
@@ -90,8 +93,13 @@ header h1::after { content: " ✦"; font-size: .55em; color: #ffd696; }
   box-shadow: 0 6px 18px rgba(200, 55, 55, 0.35);
   outline: none;
 }
-/* geöffnetes Türchen: hellerer gelber Rahmen + Funke */
-.door.opened { border-color: #ffd696; }
+/* geöffnetes Türchen: warmes Hüttenlicht scheint heraus */
+.door.opened {
+  background:
+    radial-gradient(circle at 50% 45%, rgba(255, 208, 138, 0.65), transparent 58%),
+    linear-gradient(150deg, #5a6f86, #33506b 75%);
+  border-color: #ffd696;
+}
 .door.opened::after {
   content: "✦"; position: absolute; bottom: 8px; right: 10px;
   color: #ffd696; font-size: 1rem;
