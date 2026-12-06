@@ -32,12 +32,19 @@ const doors = [
     image: "img/05.jpg", font: "Nunito", color: "#fff8ea",
     content: `<p>Endlich, nach zwei Jahren klappt es: Heute fahren wir auf den Töpfermarkt nach Thurnau. Zwischen allen Ständen suchen wir zwei Tassen aus — unsere Morgenkaffee-Tassen, für alle weiteren Morgen.</p>
 <p>Und danach: Glühwein, während wir uns schon auf den ersten Kaffee freuen.</p>` },
+  // Türchen 6: Islands verborgenes Volk (Huldufólk) — Elfenhaus basteln + Licht.
+  // Bild: "Elf houses" (Fingalo), CC BY-SA 2.0 de, Wikimedia Commons — Credit unsichtbar (CREDITS.md)
   { day: 6,  time: "day",     title: "Türchen 6", ...base,
     image: "img/06.jpg", font: "Caveat", color: "#fff8ea",
+    content: `<p>In Island ist der Glaube an das sogenannte „verborgene Volk“ (Huldufólk – Elfen und Feen) sowie an Trolle tief in der Kultur verankert und prägt die gesamte Weihnachtszeit (Jól).</p>
+<p>• Besuche und Lichter für die Elfen. Der isländischen Folklore zufolge ziehen die Elfen an Heiligabend, Silvester und am Dreikönigstag (Þrettándinn) um oder feiern große Feste. Viele Isländer putzen daher vor Weihnachten das Haus besonders gründlich und lassen über Nacht Lichter brennen, damit die Huldufólk ihren Weg finden und sich willkommen fühlen.</p>
+<p>wir wollen heute den Feen eine kleine Behausung zusammen basteln und ihnen ein Licht machen. Vielleicht besucht uns ja dann eine an Weihnachten.</p>` },
+  // Türchen 7: kleiner Ausflug (Winterpicknick), Stiefel-Überraschung — von Türchen 6 hierher geschoben
+  { day: 7,  time: "day",     title: "Türchen 7", ...base,
+    image: "img/07.jpg", font: "Caveat", color: "#fff8ea",
     content: `<p>Heute machen wir einen kleinen Ausflug.</p>
 <p>Zieh dich warm an :-)</p>
 <p>PS: schau mal in deinen Stiefel!</p>` },
-  { day: 7,  time: "day",     title: "Türchen 7",  ...base },
   { day: 8,  time: "evening", title: "Türchen 8",  ...base },
   { day: 9,  time: "day",     title: "Türchen 9",  ...base },
   { day: 10, time: "evening", title: "Türchen 10", ...base },
