@@ -3,4 +3,4 @@
 cd "$(dirname "$0")"
 PUSH=1 node check.js || { echo "Nicht gepusht: erst preview:true entfernen (Türchen sperren)."; exit 1; }
 git add -A && git commit -m "$1" || true
-git push github master && git push origin master
+git push github master

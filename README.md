@@ -14,5 +14,5 @@ Tägliche Pflege:
 1. Stichpunkte an Hermes geben ("Tag 5: …")
 2. Hermes ersetzt im Türchen-Objekt in data.js den content-Wert (<p>…</p>), ggf. title.
 3. node check.js  → muss "OK: 24 Türchen …" ausgeben.
-4. git push github master  (und optional: git push origin master für das Firmen-Gitea)
+4. git push github master
 Sonne/Mond selbst ändern: time-Feld auf "day" oder "evening" setzen.
