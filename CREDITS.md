@@ -9,5 +9,6 @@
 | 5 | img/05.jpg | Töpfermarkt-Schild (Benneckenstein — nur Atmosphäre, kein Thurnau-Foto) | Goldmull | CC BY-SA 4.0 (Wikimedia Commons) |
 | 6 | img/06.jpg | Elf houses (isländisches Elfenhaus) | Fingalo (Wikimedia Commons) | CC BY-SA 2.0 de (Wikimedia Commons), bearbeitet (Crop 4:3) |
 | 7 | img/07.jpg | Picnic Table in Snow | WindBorneListener | CC0 (Wikimedia Commons) |
+| 8 | img/08.jpg | Tomte (zwei Weihnachtswichtel im Schnee) | sussi1 (Wikimedia Commons) | CC BY-SA 4.0 (Wikimedia Commons), bearbeitet (Crop 4:3) |
 
 Pro neuem Türchen hier eine Zeile ergänzen; im `content`-HTML steht kein Credit.

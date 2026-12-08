@@ -45,7 +45,11 @@ const doors = [
     content: `<p>Heute machen wir einen kleinen Ausflug.</p>
 <p>Zieh dich warm an :-)</p>
 <p>PS: schau mal in deinen Stiefel!</p>` },
-  { day: 8,  time: "evening", title: "Türchen 8",  ...base },
+  // Türchen 8: Nisse hat einen Brief — Briefkasten.
+  // Bild: "Tomte by sussi1" (zwei Weihnachtswichtel im Schnee), CC BY-SA 4.0, Wikimedia Commons — Credit unsichtbar (CREDITS.md)
+  { day: 8,  time: "evening", title: "Türchen 8", ...base,
+    image: "img/08.jpg", font: "Caveat", color: "#fff8ea",
+    content: `<p>Heute hat Nisse einen Brief für dich. Schau doch mal in seinem Briefkasten nach.</p>` },
   { day: 9,  time: "day",     title: "Türchen 9",  ...base },
   { day: 10, time: "evening", title: "Türchen 10", ...base },
   { day: 11, time: "day",     title: "Türchen 11", ...base },
