@@ -50,7 +50,11 @@ const doors = [
   { day: 8,  time: "day",     title: "Türchen 8", ...base,
     image: "img/08.jpg", font: "Caveat", color: "#fff8ea",
     content: `<p>Heute hat Nisse einen Brief für dich. Schau doch mal in seinem Briefkasten nach.</p>` },
-  { day: 9,  time: "day",     title: "Türchen 9",  ...base },
+  // Türchen 9: Türchen-Tausch (Hamburg erst morgen) + Zwischendurch-Geschenk; Bild/TODO in CHECKLISTE.md
+  // Bild: "Wrapped gift" (CC BY-SA 4.0, Wikimedia Commons) — Credit unsichtbar (CREDITS.md)
+  { day: 9,  time: "day",     title: "Türchen 9",  ...base,
+    image: "img/09.jpg", font: "Caveat", color: "#fff8ea",
+    content: `<p>Da wir erst morgen nach Hamburg fahren, musste ich einmal wieder Türchen tauschen ;-) heute bekommst du ein kleines Zwischendurch-Geschenk von mir. Erwarte nicht zu viel, es ist nur was kleines :-)</p>` },
   { day: 10, time: "evening", title: "Türchen 10", ...base },
   { day: 11, time: "day",     title: "Türchen 11", ...base },
   { day: 12, time: "evening", title: "Türchen 12", ...base },
