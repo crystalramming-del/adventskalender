@@ -11,5 +11,6 @@
 | 7 | img/07.jpg | Picnic Table in Snow | WindBorneListener | CC0 (Wikimedia Commons) |
 | 8 | img/08.jpg | Tomte (zwei Weihnachtswichtel im Schnee) | sussi1 (Wikimedia Commons) | CC BY-SA 4.0 (Wikimedia Commons), bearbeitet (Crop 4:3) |
 | 9 | img/09.jpg | Wrapped gift (klein verpacktes Geschenk mit Schleifenband) | Wikimedia Commons | CC BY-SA 4.0 (Wikimedia Commons), bearbeitet (Crop 4:3) |
+| 10 | img/10.jpg | Santa Pauli (Hamburger Christmas & Streetfoodfestival, St. Pauli) | Wikimedia Commons | CC BY-SA 4.0 (Wikimedia Commons), bearbeitet (Crop 4:3) |
 
 Pro neuem Türchen hier eine Zeile ergänzen; im `content`-HTML steht kein Credit.
