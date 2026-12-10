@@ -57,7 +57,7 @@ const doors = [
     content: `<p>Da wir erst morgen nach Hamburg fahren, musste ich einmal wieder Türchen tauschen ;-) heute bekommst du ein kleines Zwischendurch-Geschenk von mir. Erwarte nicht zu viel, es ist nur was kleines :-)</p>` },
   // Türchen 10: Hamburg-Fahrt + Weihnachtsgeschichte "Kinky Christmas", abwechselnd 5 Dinge die schiefgelaufen sind.
   // Bild: "Santa Pauli 2018 01" (Hamburger Christmas & Streetfoodfestival, St. Pauli), CC BY-SA 4.0, Wikimedia Commons — Credit unsichtbar (CREDITS.md)
-  { day: 10, time: "evening", title: "Türchen 10", ...base,
+  { day: 10, time: "day", title: "Türchen 10", ...base,
     image: "img/10.jpg", font: "Caveat", color: "#ffe9c9",
     content: `<p>Heute geht es nach Hamburg - wir haben eine lange Fahrt vor uns, weshalb ich dachte, es wäre schön, sich ein bisschen die Zeit zu vertreiben. Ich möchte mit dir eine Weihnachtsgeschichte über ein Kinky Weihnachtsfest erfinden. Wir erzählen abwechselnd. Die Aufgabe: Jeder von uns muss sich 5 Dinge überlegen, was an Weihnachten deswegen schiefgelaufen ist. Gute Fahrt :-)</p>` },
   { day: 11, time: "day",     title: "Türchen 11", ...base },
