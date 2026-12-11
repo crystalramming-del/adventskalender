@@ -60,7 +60,11 @@ const doors = [
   { day: 10, time: "day", title: "Türchen 10", ...base,
     image: "img/10.jpg", font: "Caveat", color: "#ffe9c9",
     content: `<p>Heute geht es nach Hamburg - wir haben eine lange Fahrt vor uns, weshalb ich dachte, es wäre schön, sich ein bisschen die Zeit zu vertreiben. Ich möchte mit dir eine Weihnachtsgeschichte über ein Kinky Weihnachtsfest erfinden. Wir erzählen abwechselnd. Die Aufgabe: Jeder von uns muss sich 5 Dinge überlegen, was an Weihnachten deswegen schiefgelaufen ist. Gute Fahrt :-)</p>` },
-  { day: 11, time: "day",     title: "Türchen 11", ...base },
+  // Türchen 11: Aufgabe — Weihnachtsmarkt-Selfie zu dritt für die Pinnwand.
+  // Bild: "Christmas market lights over the stalls at night in Salzburg (December 2026)" (Ludovic Delot), CC BY-SA 4.0, Wikimedia Commons — Credit unsichtbar (CREDITS.md)
+  { day: 11, time: "day",     title: "Türchen 11", ...base,
+    image: "img/11.jpg", font: "Caveat", color: "#ffe9c9",
+    content: `<p>heute bekommst du eine kleine Aufgabe von mir: Für unsere Pinnwand wäre es doch schön, wenn wir ein neues Foto hätten - vielleicht eignet sich ja der Weihnachtsmarkt als perfekte Location für ein Selfie - diemal zu dritt ;-)</p>` },
   { day: 12, time: "evening", title: "Türchen 12", ...base },
   { day: 13, time: "day",     title: "Türchen 13", ...base },
   { day: 14, time: "evening", title: "Türchen 14", ...base },

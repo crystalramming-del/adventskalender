@@ -14,3 +14,4 @@
 | 10 | img/10.jpg | Santa Pauli (Hamburger Christmas & Streetfoodfestival, St. Pauli) | Wikimedia Commons | CC BY-SA 4.0 (Wikimedia Commons), bearbeitet (Crop 4:3) |
 
 Pro neuem Türchen hier eine Zeile ergänzen; im `content`-HTML steht kein Credit.
+| 11 | img/11.jpg | Christmas market lights over the stalls at night in Salzburg | Ludovic Delot (Wikimedia Commons) | CC BY-SA 4.0 (Wikimedia Commons), bearbeitet (Crop 4:3) |
