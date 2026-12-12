@@ -15,3 +15,4 @@
 
 Pro neuem Türchen hier eine Zeile ergänzen; im `content`-HTML steht kein Credit.
 | 11 | img/11.jpg | Christmas market lights over the stalls at night in Salzburg | Ludovic Delot (Wikimedia Commons) | CC BY-SA 4.0 (Wikimedia Commons), bearbeitet (Crop 4:3) |
+| 12 | img/12.jpg | Kartenposter-Ausschnitt aus dem mapimage.de-Editor (Ansicht der gemeinsamen Stadt) | User-Screenshot | privat |

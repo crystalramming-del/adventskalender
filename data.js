@@ -65,7 +65,12 @@ const doors = [
   { day: 11, time: "day",     title: "Türchen 11", ...base,
     image: "img/11.jpg", font: "Caveat", color: "#ffe9c9",
     content: `<p>heute bekommst du eine kleine Aufgabe von mir: Für unsere Pinnwand wäre es doch schön, wenn wir ein neues Foto hätten - vielleicht eignet sich ja der Weihnachtsmarkt als perfekte Location für ein Selfie - diemal zu dritt ;-)</p>` },
-  { day: 12, time: "evening", title: "Türchen 12", ...base },
+  // Türchen 12: Kartenposter mit besonderen Orten (mapimage.de) — tagsüber.
+  // Bild: Screenshot eines Kartenposter-Entwurfs aus dem mapimage.de-Editor (User-Screenshot)
+  { day: 12, time: "day", title: "Türchen 12", ...base,
+    image: "img/12.jpg", font: "Caveat", color: "#ffe9c9",
+    content: `<p>Der Flur und das Treppenhaus unserer gemeinsamen Wohnung ist noch ein bisschen leer. Ich möchte heute gemeinsam mit dir etwas gestalten - keine Sorge, basteln musst du heute nicht ;-) heute wollen wir  Kartenposter erstellen, mit Orten, die für uns eine Bedeutung haben. Dazu können wir vielleicht dieses Programm verwenden: <a href="https://www.mapimage.de/editor/#9/49.3452/11.1258">https://www.mapimage.de/editor/#9/49.3452/11.1258</a></p>
+<p>Ein paar besondere Orte fallen mir da schon ein - dir auch? ;-)</p>` },
   { day: 13, time: "day",     title: "Türchen 13", ...base },
   { day: 14, time: "evening", title: "Türchen 14", ...base },
   { day: 15, time: "day",     title: "Türchen 15", ...base },
