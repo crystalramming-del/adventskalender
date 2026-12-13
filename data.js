@@ -71,7 +71,12 @@ const doors = [
     image: "img/12.jpg", font: "Caveat", color: "#ffe9c9",
     content: `<p>Der Flur und das Treppenhaus unserer gemeinsamen Wohnung ist noch ein bisschen leer. Ich möchte heute gemeinsam mit dir etwas gestalten - keine Sorge, basteln musst du heute nicht ;-) heute wollen wir  Kartenposter erstellen, mit Orten, die für uns eine Bedeutung haben. Dazu können wir vielleicht dieses Programm verwenden: <a href="https://www.mapimage.de/editor/#9/49.3452/11.1258">https://www.mapimage.de/editor/#9/49.3452/11.1258</a></p>
 <p>Ein paar besondere Orte fallen mir da schon ein - dir auch? ;-)</p>` },
-  { day: 13, time: "day",     title: "Türchen 13", ...base },
+  // Türchen 13: TPE-Kurs-Termin verpasst, Ersatz: gemeinsam TPE-Möglichkeiten im Internet suchen.
+  // Bild: "Weihnachtskugeln (31280138675)" (Theo335), CC BY 2.0, Wikimedia Commons — Credit unsichtbar (CREDITS.md)
+  { day: 13, time: "day",     title: "Türchen 13", ...base,
+    image: "img/13.jpg", font: "Chewy", color: "#fff8ea",
+    content: `<p>Heute habe ich eine schlechte Nachricht für dich: Eigentlich sollte hier heute ein Link zu einer Veranstaltung stehen, die ich für uns buchen wollte: Dem Power-Exchange kurs. Leider habe ich mich im Termin vertan - der Kurs war bereits am Donnerstag :-(</p>
+<p>Als Ersatz habe ich mir überlegt, dass wir ja gemeinsam im Internet selbst nach Möglichkeiten von TPE suchen können, die uns ein bisschen die Weihnachtszeit versüßen könnten. Was meinst du?</p>` },
   { day: 14, time: "evening", title: "Türchen 14", ...base },
   { day: 15, time: "day",     title: "Türchen 15", ...base },
   { day: 16, time: "evening", title: "Türchen 16", ...base },
