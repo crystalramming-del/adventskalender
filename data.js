@@ -77,7 +77,11 @@ const doors = [
     image: "img/13.jpg", font: "Chewy", color: "#fff8ea",
     content: `<p>Heute habe ich eine schlechte Nachricht für dich: Eigentlich sollte hier heute ein Link zu einer Veranstaltung stehen, die ich für uns buchen wollte: Dem Power-Exchange kurs. Leider habe ich mich im Termin vertan - der Kurs war bereits am Donnerstag :-(</p>
 <p>Als Ersatz habe ich mir überlegt, dass wir ja gemeinsam im Internet selbst nach Möglichkeiten von TPE suchen können, die uns ein bisschen die Weihnachtszeit versüßen könnten. Was meinst du?</p>` },
-  { day: 14, time: "evening", title: "Türchen 14", ...base },
+  // Türchen 14: lange Fahrt, Wein auf der Couch; Vor-/Nachspeise fürs Essen am Freitag aussuchen.
+  // Bild: "Christmas dinner table (5299442229)" (Miia Ranta), CC BY-SA 2.0, Wikimedia Commons — Credit unsichtbar (CREDITS.md)
+  { day: 14, time: "evening", title: "Türchen 14", ...base,
+    image: "img/14.jpg", font: "Caveat", color: "#ffe9c9",
+    content: `<p>Heute waren wir auf langer Fahrt - uns beiden steht es sicherlich nicht mehr nach langen Aktivitäten, sondern eher nach einem Gläschen Wein auf der Couch...deshalb habe ich heute nur eine ganz kleine Aktivität für uns. Am Freitag, wenn dein Bruder bei uns ankommt, wollten wir ja ein kleines Essen kredenzen - die Hauptspeise: Schnitzel mit Steinpilzrahm und Kroketten steht ja schon fest. Vielleicht wollen wir zusammen noch zwei, drei Hefte wälzen und eine Vor- und Nachspeise aussuchen?</p>` },
   { day: 15, time: "day",     title: "Türchen 15", ...base },
   { day: 16, time: "evening", title: "Türchen 16", ...base },
   { day: 17, time: "day",     title: "Türchen 17", ...base },
