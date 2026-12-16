@@ -82,12 +82,12 @@ const doors = [
   { day: 14, time: "evening", title: "Türchen 14", ...base,
     image: "img/14.jpg", font: "Caveat", color: "#ffe9c9",
     content: `<p>Heute waren wir auf langer Fahrt - uns beiden steht es sicherlich nicht mehr nach langen Aktivitäten, sondern eher nach einem Gläschen Wein auf der Couch...deshalb habe ich heute nur eine ganz kleine Aktivität für uns. Am Freitag, wenn dein Bruder bei uns ankommt, wollten wir ja ein kleines Essen kredenzen - die Hauptspeise: Schnitzel mit Steinpilzrahm und Kroketten steht ja schon fest. Vielleicht wollen wir zusammen noch zwei, drei Hefte wälzen und eine Vor- und Nachspeise aussuchen?</p>` },
-  { day: 15, time: "day",     title: "Türchen 15", ...base },
-  // Türchen 16: Haus im Wald zu Papier bringen (Grafikboard), evtl. KI lässt es real werden
+  // Türchen 15: Haus im Wald zu Papier bringen (Grafikboard), evtl. KI lässt es real werden
   // Bild: "Classic winter cabin (Unsplash)" (Ryan Graybill), CC0, Wikimedia Commons — Credit unsichtbar (CREDITS.md)
-  { day: 16, time: "day", title: "Türchen 16", ...base,
-    image: "img/16.jpg", font: "Caveat", color: "#ffe9c9",
+  { day: 15, time: "day",     title: "Türchen 15", ...base,
+    image: "img/15.jpg", font: "Caveat", color: "#ffe9c9",
     content: `<p>Letztes Jahr haben wir zu dieser Zeit unser Haus im Wald erdacht. Heute möchte ich es mit dir zu Papier bringen.</p>\n<p>Lass es uns zusammen auf deinem Grafikboard malen - ob wir es beide genauso sehen?</p>\n<p>Vielleicht hilft uns die KI am ende, es "real werden" zu lassen. Nimm ein Bild einer Winterlandschaft.</p>` },
+  { day: 16, time: "evening", title: "Türchen 16", ...base },
   { day: 17, time: "day",     title: "Türchen 17", ...base },
   { day: 18, time: "evening", title: "Türchen 18", ...base },
   { day: 19, time: "day",     title: "Türchen 19", ...base },

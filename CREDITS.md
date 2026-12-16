@@ -18,4 +18,4 @@ Pro neuem Türchen hier eine Zeile ergänzen; im `content`-HTML steht kein Credi
 | 12 | img/12.jpg | Kartenposter-Ausschnitt aus dem mapimage.de-Editor (Ansicht der gemeinsamen Stadt) | User-Screenshot | privat |
 | 13 | img/13.jpg | Weihnachtskugeln (31280138675) | Theo335 (Wikimedia Commons) | CC BY 2.0 (Wikimedia Commons), bearbeitet (Crop 4:3) |
 | 14 | img/14.jpg | Christmas dinner table (5299442229) | Miia Ranta (Wikimedia Commons) | CC BY-SA 2.0 (Wikimedia Commons), bearbeitet (Crop 4:3) |
-| 16 | img/16.jpg | Classic winter cabin (Unsplash) | Ryan Graybill (Wikimedia Commons) | CC0 (Wikimedia Commons), bearbeitet (Crop 4:3) |
+| 15 | img/15.jpg | Classic winter cabin (Unsplash) | Ryan Graybill (Wikimedia Commons) | CC0 (Wikimedia Commons), bearbeitet (Crop 4:3) |
