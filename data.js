@@ -87,7 +87,11 @@ const doors = [
   { day: 15, time: "day",     title: "Türchen 15", ...base,
     image: "img/15.jpg", font: "Caveat", color: "#ffe9c9",
     content: `<p>Letztes Jahr haben wir zu dieser Zeit unser Haus im Wald erdacht. Heute möchte ich es mit dir zu Papier bringen.</p>\n<p>Lass es uns zusammen auf deinem Grafikboard malen - ob wir es beide genauso sehen?</p>\n<p>Vielleicht hilft uns die KI am ende, es "real werden" zu lassen. Nimm ein Bild einer Winterlandschaft.</p>` },
-  { day: 16, time: "evening", title: "Türchen 16", ...base },
+  // Türchen 16: Abendaufgabe — aus dem heutigen Abendessen einen Profikoch-Löffel kreieren (TheTaste Experience)
+  // Bild: "Christmas food of Poland, Christmas Eve dinner, Brisbane, 2020, 05" (Kgbo), CC BY-SA 4.0, Wikimedia Commons — Credit unsichtbar (CREDITS.md)
+  { day: 16, time: "evening", title: "Türchen 16", ...base,
+    image: "img/16.jpg", font: "Caveat", color: "#ffe9c9",
+    content: `<p>Da du heute abend kochst, möchte ich gerne auf unsere TheTaste Experience der verangenen Wochen zurückgreifen. "du würdest so gerne mal einen Löffel kochen", hast du gesagt. Für ein aufwändiges Menü hatten wir die letzten Tage aber leider keine Zeit.</p>\n<p>Deshalb deine heutige Abendaufgabe: Kreiere aus dem, was du heute abend kochst, gleichzeitig einen Löffel! Er soll aber nach Profikoch aussehen! Viel Spaß :-)</p>\n<p>Nimm ein Bild mit Weihnachtsmenü.</p>` },
   { day: 17, time: "day",     title: "Türchen 17", ...base },
   { day: 18, time: "evening", title: "Türchen 18", ...base },
   { day: 19, time: "day",     title: "Türchen 19", ...base },
